@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+        <title>LaGeo - WebGIS</title>
+        <link rel="stylesheet" href="style.css"></link>
+    </head>
+    
+    <body>
+        
+        <section id="main">
+            <div class="container">
+                <nav>
+                    <img src="./img/logo.png" alt="" class="logo">
+                    <ul class="nav-list">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><button class="btn btn-secondary">202-505-3333</button></li>
+                    </ul>
+                </nav>
+
+                <div class="main-content">
+                    <h1 class="intro-heading">Trip in GIS Way</h1>
+                    <h1 class="main-heading">LaGeo - GIS Tourism</h1>
+                    <p>
+                        Rencanakan perjalanan Anda bersama GIS!
+                    </p>
+                    <button class="btn btn-primary">Mulai</button>
+                    
+                </div>
+
+            </div>
+        </section>
+        <section id="services">
+            <div class="container">
+                <div class="section-title">
+                    <h1>Layanan Kami</h1>
+                    <div class="line"></div>
+                </div>
+                <div class="services">
+                    <div class="service">
+                        <img src="./img/service-1.png" alt="">
+                        <h3>Web Design</h3>
+                        <p>Focus on how ....</p>
+                    </div>
+
+                    <div class="service">
+                        <img src="./img/service-2.png" alt="">
+                        <h3>Graphic Design</h3>
+                        <p>Focus on how ....</p>
+                    </div>
+
+                    <div class="service">
+                        <img src="./img/service-3.png" alt="">
+                        <h3>Content Creation Design</h3>
+                        <p>Focus on how ....</p>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonial">
+            <div class="container">
+                <img src="./img/quote.png" alt="">
+                <h1>"Okee"</h1>
+                <div class="profile">
+                    <img src="./img/profile.png" alt="">
+                    <h4>Sunaryo</h4>
+                </div>
+            </div>
+        </section>
+
+        <section id="about-us">
+            <div class="container">
+                <div class="about-text">
+                    <h4>About Us</h4>
+                    <h1>Tell blabla</h1>
+                    <p>Ayooo sini join</p>
+                    <button class="btn btn-primary">Klik Di Sini!</button>
+                </div>
+                <div class="about-profile">
+                    <img src="./img/profile.png" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section id="questions">
+            <div class="container">
+                <h1>QUESTIONS?</h1>
+                <p>akuuu</p>
+                <button class="btn btn-primary">Join Sini</button>
+            </div>
+        </section>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Urutan</th>
+                    <th>Spot</th>
+                    <th>Reviews</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1.</td>
+                    <td>Pantai Liang Bala</td>
+                    <td>4.5/5</td>
+                </tr>
+
+                <tr>
+                    <td>2.</td>
+                    <td>Pantai Cepi Watu</td>
+                    <td>4.3/5</td>
+                </tr>
+
+                <tr>
+                    <td>3.</td>
+                    <td>Pantai Dermaga</td>
+                    <td>4.0/5</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <footer>
+            <div class="container">
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <img src="./img/logo-colored.png" alt="" class="footerLogo">
+            </div>
+        </footer>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --primary: #536942;
+    --secondary: #ffd936;
+    --white: #efefef;
+}
+
+body{
+    font-family: "PT Sans", sans-serif
+    color:var(--primary);
+}
+
+#main{
+    background-image:url("main.jpg")
+    min-height: 70vh;
+    background-position: bottom center;
+    backgrounf-size: cover;
+}
+
+.container{
+    max-width: 1200px;
+    padding:16px;
+    margin: auto;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+.nav.list{
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+        </style>
+    </body>
